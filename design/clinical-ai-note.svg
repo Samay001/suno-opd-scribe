@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-label="Suno clinical AI note workspace">
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#F5F7F3" stroke="none" stroke-width="1"/>
+<g id="topbar">
+<rect x="0" y="0" width="1440" height="73" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="0" y1="72" x2="1440" y2="72" stroke="#E5EBE6"/>
+<rect x="31" y="18" width="36" height="36" rx="10" fill="#195548" stroke="none" stroke-width="1"/>
+<text x="49" y="42" fill="#D3F0BE" font-size="19" font-weight="700" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">✦</text>
+<text x="78" y="42" fill="#195548" font-size="26" font-weight="800" font-family="Manrope, Arial, sans-serif">suno.</text>
+<text x="80" y="55" fill="#81918A" font-size="10" font-weight="800" font-family="Manrope, Arial, sans-serif" letter-spacing="1.5">OPD SCRIBE</text>
+<circle cx="624" cy="36" r="4" fill="#70B486"/>
+<text x="639" y="40" fill="#64746E" font-size="10" font-weight="800" font-family="Manrope, Arial, sans-serif" letter-spacing="1.5">CLINICAL WORKSPACE</text>
+<line x1="791" y1="28" x2="791" y2="45" stroke="#D7E1D9"/>
+<text x="807" y="40" fill="#41564E" font-size="12" font-weight="600" font-family="DM Sans, Arial, sans-serif">New consultation</text>
+<rect x="1247" y="22" width="145" height="29" rx="14" fill="#F0F6EC" stroke="#E3ECDD" stroke-width="1"/>
+<text x="1320" y="41" fill="#536E54" font-size="11" font-weight="700" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">◇  Synthetic data only</text>
+</g>
+<g id="workspace-heading">
+<text x="38" y="116" fill="#5A8976" font-size="10" font-weight="800" font-family="Manrope, Arial, sans-serif" letter-spacing="1.5">CONSULTATION WORKSPACE</text>
+<line x1="237" y1="112" x2="267" y2="112" stroke="#8EB5A2"/>
+<text x="38" y="157" fill="#162A2A" font-size="38" font-weight="800" font-family="Manrope, Arial, sans-serif">Listen. Document.</text>
+<text x="409" y="157" fill="#2E7666" font-size="38" font-weight="800" font-family="Manrope, Arial, sans-serif">Verify.</text>
+<text x="39" y="181" fill="#788981" font-size="14" font-weight="400" font-family="DM Sans, Arial, sans-serif">An evidence-backed clinical note, ready for your review.</text>
+<circle cx="1132" cy="153" r="5" fill="#EDBD69"/>
+<text x="1145" y="157" fill="#64776D" font-size="12" font-weight="400" font-family="DM Sans, Arial, sans-serif">Draft in progress</text>
+<text x="1404" y="157" fill="#9AA9A0" font-size="12" font-weight="400" font-family="DM Sans, Arial, sans-serif" text-anchor="end">·  27 Dec 2026</text>
+</g>
+<g id="conversation-panel">
+<rect x="24" y="205" width="381" height="650" rx="15" fill="#FFFFFF" stroke="#E2E9E4" stroke-width="1"/>
+<text x="46" y="234" fill="#5A8976" font-size="10" font-weight="800" font-family="Manrope, Arial, sans-serif" letter-spacing="1.5">01 / INPUT</text>
+<text x="46" y="262" fill="#162A2A" font-size="19" font-weight="800" font-family="Manrope, Arial, sans-serif">Conversation</text>
+<line x1="24" y1="283" x2="405" y2="283" stroke="#E2E9E4"/>
+<text x="379" y="253" fill="#9EACA3" font-size="13" font-weight="400" font-family="DM Sans, Arial, sans-serif" text-anchor="end">•••</text>
+<rect x="43" y="300" width="343" height="37" rx="9" fill="#F3F6F2" stroke="none" stroke-width="1"/>
+<rect x="47" y="304" width="84" height="29" rx="7" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="89" y="323" fill="#195548" font-size="11" font-weight="700" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">Sample</text>
+<text x="174" y="323" fill="#7A8A82" font-size="11" font-weight="700" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">Record</text>
+<text x="258" y="323" fill="#7A8A82" font-size="11" font-weight="700" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">Upload</text>
+<text x="344" y="323" fill="#7A8A82" font-size="11" font-weight="700" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">Paste</text>
+<rect x="43" y="352" width="343" height="66" rx="10" fill="#F7FBF5" stroke="#E3EEE1" stroke-width="1"/>
+<rect x="55" y="365" width="40" height="40" rx="10" fill="#E9F5E3" stroke="none" stroke-width="1"/>
+<text x="75" y="392" fill="#397455" font-size="19" font-weight="700" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">✦</text>
+<text x="107" y="380" fill="#162A2A" font-size="12" font-weight="700" font-family="DM Sans, Arial, sans-serif">Sample consultation</text>
+<text x="107" y="398" fill="#8B9A8E" font-size="10" font-weight="400" font-family="DM Sans, Arial, sans-serif">Hinglish · 2 speakers · 49 sec</text>
+<rect x="329" y="373" width="46" height="20" rx="5" fill="#E7F3E8" stroke="none" stroke-width="1"/>
+<text x="352" y="386" fill="#447F53" font-size="9" font-weight="800" font-family="Manrope, Arial, sans-serif" text-anchor="middle">READY</text>
+<line x1="24" y1="433" x2="405" y2="433" stroke="#E2E9E4"/>
+<text x="48" y="460" fill="#162A2A" font-size="12" font-weight="700" font-family="DM Sans, Arial, sans-serif">▣  Transcript</text>
+<rect x="154" y="444" width="24" height="20" rx="5" fill="#EDF2EC" stroke="none" stroke-width="1"/>
+<text x="166" y="458" fill="#708176" font-size="10" font-weight="700" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">8</text>
+<line x1="24" y1="477" x2="405" y2="477" stroke="#E2E9E4"/>
+<rect x="43" y="491" width="343" height="35" rx="8" fill="#F7F9F6" stroke="#EDF0EB" stroke-width="1"/>
+<text x="57" y="513" fill="#93A297" font-size="18" font-weight="400" font-family="DM Sans, Arial, sans-serif">⌕</text>
+<text x="79" y="513" fill="#93A297" font-size="11" font-weight="400" font-family="DM Sans, Arial, sans-serif">Search conversation</text>
+<text x="45" y="552" fill="#9AABA0" font-size="10" font-weight="400" font-family="DM Sans, Arial, sans-serif">00:04</text>
+<text x="93" y="552" fill="#B17A40" font-size="10" font-weight="700" font-family="DM Sans, Arial, sans-serif">Patient</text>
+<text x="93" y="570" fill="#2D4039" font-size="11" font-weight="400" font-family="DM Sans, Arial, sans-serif">Sir teen din se fever hai, kal raat se</text>
+<text x="93" y="585" fill="#2D4039" font-size="11" font-weight="400" font-family="DM Sans, Arial, sans-serif">body pain bhi hai.</text>
+<text x="45" y="623" fill="#9AABA0" font-size="10" font-weight="400" font-family="DM Sans, Arial, sans-serif">00:10</text>
+<text x="93" y="623" fill="#287366" font-size="10" font-weight="700" font-family="DM Sans, Arial, sans-serif">Doctor</text>
+<text x="93" y="641" fill="#2D4039" font-size="11" font-weight="400" font-family="DM Sans, Arial, sans-serif">Cough hai? Breathing mein dikkat?</text>
+<text x="45" y="674" fill="#9AABA0" font-size="10" font-weight="400" font-family="DM Sans, Arial, sans-serif">00:14</text>
+<text x="93" y="674" fill="#B17A40" font-size="10" font-weight="700" font-family="DM Sans, Arial, sans-serif">Patient</text>
+<text x="93" y="692" fill="#2D4039" font-size="11" font-weight="400" font-family="DM Sans, Arial, sans-serif">Thoda cough hai, breathing mein koi</text>
+<text x="93" y="707" fill="#2D4039" font-size="11" font-weight="400" font-family="DM Sans, Arial, sans-serif">problem nahi hai.</text>
+<rect x="37" y="731" width="353" height="70" rx="8" fill="#F1F8EE" stroke="#DCEBD8" stroke-width="1"/>
+<text x="45" y="747" fill="#9AABA0" font-size="10" font-weight="400" font-family="DM Sans, Arial, sans-serif">00:25</text>
+<text x="93" y="747" fill="#B17A40" font-size="10" font-weight="700" font-family="DM Sans, Arial, sans-serif">Patient</text>
+<text x="93" y="765" fill="#2D4039" font-size="11" font-weight="400" font-family="DM Sans, Arial, sans-serif">Mujhe diabetes ya BP nahi hai. Papa</text>
+<text x="93" y="780" fill="#2D4039" font-size="11" font-weight="400" font-family="DM Sans, Arial, sans-serif">ko diabetes hai. Penicillin se allergy hai.</text>
+<text x="45" y="819" fill="#9AABA0" font-size="10" font-weight="400" font-family="DM Sans, Arial, sans-serif">00:34</text>
+<text x="93" y="819" fill="#287366" font-size="10" font-weight="700" font-family="DM Sans, Arial, sans-serif">Doctor</text>
+<text x="93" y="837" fill="#2D4039" font-size="11" font-weight="400" font-family="DM Sans, Arial, sans-serif">Temperature 101 Fahrenheit hai.</text>
+</g>
+<g id="clinical-note-panel">
+<rect x="417" y="205" width="618" height="650" rx="15" fill="#FFFFFF" stroke="#E2E9E4" stroke-width="1"/>
+<text x="439" y="234" fill="#5A8976" font-size="10" font-weight="800" font-family="Manrope, Arial, sans-serif" letter-spacing="1.5">02 / DOCUMENT</text>
+<text x="439" y="262" fill="#162A2A" font-size="19" font-weight="800" font-family="Manrope, Arial, sans-serif">Clinical note</text>
+<line x1="417" y1="283" x2="1035" y2="283" stroke="#E2E9E4"/>
+<rect x="953" y="235" width="59" height="23" rx="6" fill="#E7F3E8" stroke="none" stroke-width="1"/>
+<text x="982" y="251" fill="#447F53" font-size="9" font-weight="800" font-family="Manrope, Arial, sans-serif" text-anchor="middle">DRAFT</text>
+<text x="447" y="316" fill="#2C6758" font-size="11" font-weight="800" font-family="DM Sans, Arial, sans-serif">▤  Structured note</text>
+<rect x="887" y="295" width="125" height="32" rx="8" fill="#F5FAF3" stroke="#DCE9DA" stroke-width="1"/>
+<text x="949" y="315" fill="#39765B" font-size="10" font-weight="800" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">✦  Regenerate notes</text>
+<line x1="417" y1="337" x2="1035" y2="337" stroke="#E2E9E4"/>
+<text x="447" y="363" fill="#809088" font-size="10" font-weight="800" font-family="Manrope, Arial, sans-serif" letter-spacing="1.5">CHIEF COMPLAINTS</text>
+<circle cx="452" cy="386" r="3.5" fill="#86B78C"/>
+<text x="466" y="390" fill="#2D4039" font-size="12" font-weight="500" font-family="DM Sans, Arial, sans-serif">Fever, body ache and mild cough</text>
+<text x="466" y="408" fill="#9BA89E" font-size="9" font-weight="400" font-family="DM Sans, Arial, sans-serif">Conversation · documented</text>
+<rect x="953" y="374" width="52" height="26" rx="6" fill="#F2F8ED" stroke="#E0ECDC" stroke-width="1"/>
+<text x="979" y="391" fill="#4C8968" font-size="10" font-weight="700" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">2 refs</text>
+<line x1="442" y1="421" x2="1011" y2="421" stroke="#EDF0EB"/>
+<text x="447" y="433" fill="#809088" font-size="10" font-weight="800" font-family="Manrope, Arial, sans-serif" letter-spacing="1.5">HISTORY OF PRESENT ILLNESS</text>
+<circle cx="452" cy="456" r="3.5" fill="#86B78C"/>
+<text x="466" y="460" fill="#2D4039" font-size="12" font-weight="500" font-family="DM Sans, Arial, sans-serif">Fever for 3 days; body ache since last night</text>
+<text x="466" y="478" fill="#9BA89E" font-size="9" font-weight="400" font-family="DM Sans, Arial, sans-serif">Conversation · documented</text>
+<rect x="953" y="444" width="52" height="26" rx="6" fill="#F2F8ED" stroke="#E0ECDC" stroke-width="1"/>
+<text x="979" y="461" fill="#4C8968" font-size="10" font-weight="700" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">1 ref</text>
+<line x1="442" y1="491" x2="1011" y2="491" stroke="#EDF0EB"/>
+<text x="447" y="503" fill="#809088" font-size="10" font-weight="800" font-family="Manrope, Arial, sans-serif" letter-spacing="1.5">RELEVANT NEGATIVES</text>
+<circle cx="452" cy="526" r="3.5" fill="#78A5C6"/>
+<text x="466" y="530" fill="#2D4039" font-size="12" font-weight="500" font-family="DM Sans, Arial, sans-serif">No breathing difficulty reported</text>
+<text x="466" y="548" fill="#9BA89E" font-size="9" font-weight="400" font-family="DM Sans, Arial, sans-serif">Conversation · denied</text>
+<rect x="953" y="514" width="52" height="26" rx="6" fill="#F2F8ED" stroke="#E0ECDC" stroke-width="1"/>
+<text x="979" y="531" fill="#4C8968" font-size="10" font-weight="700" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">1 ref</text>
+<line x1="442" y1="561" x2="1011" y2="561" stroke="#EDF0EB"/>
+<text x="447" y="573" fill="#809088" font-size="10" font-weight="800" font-family="Manrope, Arial, sans-serif" letter-spacing="1.5">MEDICAL HISTORY</text>
+<circle cx="452" cy="596" r="3.5" fill="#78A5C6"/>
+<text x="466" y="600" fill="#2D4039" font-size="12" font-weight="500" font-family="DM Sans, Arial, sans-serif">Patient denies diabetes and hypertension</text>
+<text x="466" y="618" fill="#9BA89E" font-size="9" font-weight="400" font-family="DM Sans, Arial, sans-serif">Conversation · denied</text>
+<rect x="953" y="584" width="52" height="26" rx="6" fill="#F2F8ED" stroke="#E0ECDC" stroke-width="1"/>
+<text x="979" y="601" fill="#4C8968" font-size="10" font-weight="700" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">2 refs</text>
+<line x1="442" y1="631" x2="1011" y2="631" stroke="#EDF0EB"/>
+<text x="447" y="643" fill="#809088" font-size="10" font-weight="800" font-family="Manrope, Arial, sans-serif" letter-spacing="1.5">FAMILY HISTORY</text>
+<circle cx="452" cy="666" r="3.5" fill="#86B78C"/>
+<text x="466" y="670" fill="#2D4039" font-size="12" font-weight="500" font-family="DM Sans, Arial, sans-serif">Father has diabetes</text>
+<text x="466" y="688" fill="#9BA89E" font-size="9" font-weight="400" font-family="DM Sans, Arial, sans-serif">Conversation · documented</text>
+<rect x="953" y="654" width="52" height="26" rx="6" fill="#F2F8ED" stroke="#E0ECDC" stroke-width="1"/>
+<text x="979" y="671" fill="#4C8968" font-size="10" font-weight="700" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">1 ref</text>
+<line x1="442" y1="701" x2="1011" y2="701" stroke="#EDF0EB"/>
+<text x="447" y="713" fill="#809088" font-size="10" font-weight="800" font-family="Manrope, Arial, sans-serif" letter-spacing="1.5">ALLERGIES</text>
+<circle cx="452" cy="736" r="3.5" fill="#86B78C"/>
+<text x="466" y="740" fill="#2D4039" font-size="12" font-weight="500" font-family="DM Sans, Arial, sans-serif">Penicillin allergy reported</text>
+<text x="466" y="758" fill="#9BA89E" font-size="9" font-weight="400" font-family="DM Sans, Arial, sans-serif">Conversation · documented</text>
+<rect x="953" y="724" width="52" height="26" rx="6" fill="#F2F8ED" stroke="#E0ECDC" stroke-width="1"/>
+<text x="979" y="741" fill="#4C8968" font-size="10" font-weight="700" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">1 ref</text>
+<line x1="442" y1="771" x2="1011" y2="771" stroke="#EDF0EB"/>
+<rect x="1026" y="351" width="3" height="441" rx="2" fill="#F1F4EF" stroke="none" stroke-width="1"/>
+<rect x="1026" y="351" width="3" height="185" rx="2" fill="#CCDCCF" stroke="none" stroke-width="1"/>
+<rect x="417" y="809" width="618" height="46" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="417" y1="809" x2="1035" y2="809" stroke="#E2E9E4"/>
+<text x="447" y="838" fill="#628573" font-size="10" font-weight="600" font-family="DM Sans, Arial, sans-serif">◇  Doctor approval required</text>
+<text x="1007" y="838" fill="#94A399" font-size="10" font-weight="600" font-family="DM Sans, Arial, sans-serif" text-anchor="end">10 documented facts</text>
+</g>
+<g id="doctor-review-panel">
+<rect x="1047" y="205" width="369" height="650" rx="15" fill="#FFFFFF" stroke="#E2E9E4" stroke-width="1"/>
+<text x="1069" y="234" fill="#5A8976" font-size="10" font-weight="800" font-family="Manrope, Arial, sans-serif" letter-spacing="1.5">03 / VERIFY</text>
+<text x="1069" y="262" fill="#162A2A" font-size="19" font-weight="800" font-family="Manrope, Arial, sans-serif">Doctor review</text>
+<line x1="1047" y1="283" x2="1416" y2="283" stroke="#E2E9E4"/>
+<rect x="1370" y="232" width="25" height="25" rx="13" fill="#F6F9F3" stroke="#E7EEE5" stroke-width="1"/>
+<text x="1382" y="249" fill="#52745D" font-size="11" font-weight="800" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">1</text>
+<rect x="1065" y="301" width="332" height="103" rx="11" fill="#EEF6EA" stroke="#E5EFDF" stroke-width="1"/>
+<rect x="1079" y="315" width="30" height="30" rx="8" fill="#DFF0D8" stroke="none" stroke-width="1"/>
+<text x="1094" y="336" fill="#4D8661" font-size="18" font-weight="400" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">◇</text>
+<text x="1079" y="365" fill="#162A2A" font-size="12" font-weight="800" font-family="Manrope, Arial, sans-serif">Review before it enters the record.</text>
+<text x="1079" y="384" fill="#788C7C" font-size="10" font-weight="400" font-family="DM Sans, Arial, sans-serif">Check evidence, clarify uncertainties, and</text>
+<text x="1079" y="397" fill="#788C7C" font-size="10" font-weight="400" font-family="DM Sans, Arial, sans-serif">make any clinical corrections.</text>
+<text x="1068" y="436" fill="#8A9B8F" font-size="10" font-weight="800" font-family="Manrope, Arial, sans-serif" letter-spacing="1.5">REVIEW QUEUE</text>
+<text x="1393" y="436" fill="#5E8B69" font-size="9" font-weight="800" font-family="Manrope, Arial, sans-serif" text-anchor="end">1 OPEN</text>
+<rect x="1065" y="450" width="332" height="155" rx="10" fill="#FFFDF8" stroke="#F0E4CD" stroke-width="1"/>
+<text x="1080" y="475" fill="#B78641" font-size="17" font-weight="400" font-family="DM Sans, Arial, sans-serif">⚠</text>
+<text x="1103" y="475" fill="#4F4C40" font-size="11" font-weight="800" font-family="DM Sans, Arial, sans-serif">Allergy verification</text>
+<text x="1080" y="497" fill="#8C8D80" font-size="10" font-weight="400" font-family="DM Sans, Arial, sans-serif">Confirm the reported penicillin allergy</text>
+<text x="1080" y="512" fill="#8C8D80" font-size="10" font-weight="400" font-family="DM Sans, Arial, sans-serif">before approval.</text>
+<text x="1080" y="537" fill="#54876B" font-size="10" font-weight="800" font-family="DM Sans, Arial, sans-serif">View source  →</text>
+<rect x="1080" y="551" width="302" height="37" rx="6" fill="#FFFFFF" stroke="#E8E4D8" stroke-width="1"/>
+<text x="1231" y="575" fill="#657968" font-size="10" font-weight="800" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">✓  Mark reviewed</text>
+<text x="1068" y="639" fill="#5D8A68" font-size="10" font-weight="800" font-family="Manrope, Arial, sans-serif" letter-spacing="1.5">SUPPORTING EVIDENCE</text>
+<rect x="1065" y="653" width="332" height="85" rx="10" fill="#F8FCF6" stroke="#DCE9DC" stroke-width="1"/>
+<text x="1079" y="673" fill="#709078" font-size="9" font-weight="700" font-family="DM Sans, Arial, sans-serif">Patient · 00:25</text>
+<text x="1079" y="693" fill="#162A2A" font-size="10" font-weight="400" font-family="DM Sans, Arial, sans-serif">“Mujhe diabetes ya BP nahi hai. Papa</text>
+<text x="1079" y="709" fill="#162A2A" font-size="10" font-weight="400" font-family="DM Sans, Arial, sans-serif">ko diabetes hai. Penicillin se allergy hai.”</text>
+<text x="1079" y="729" fill="#447D59" font-size="9" font-weight="700" font-family="DM Sans, Arial, sans-serif">▶  Replay segment</text>
+<line x1="1047" y1="754" x2="1416" y2="754" stroke="#E2E9E4"/>
+<rect x="1065" y="771" width="332" height="41" rx="8" fill="#195548" stroke="none" stroke-width="1"/>
+<text x="1231" y="797" fill="#FFFFFF" font-size="11" font-weight="800" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">Review &amp; approve  →</text>
+<text x="1136" y="836" fill="#617B6C" font-size="10" font-weight="700" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">▤  Copy note</text>
+<text x="1333" y="836" fill="#617B6C" font-size="10" font-weight="700" font-family="DM Sans, Arial, sans-serif" text-anchor="middle">▣  Print</text>
+</g>
+<g id="footer">
+<line x1="0" y1="876" x2="1440" y2="876" stroke="#E3E9E2"/>
+<circle cx="30" cy="887" r="3" fill="#70B486"/>
+<text x="41" y="891" fill="#98A89A" font-size="10" font-weight="800" font-family="Manrope, Arial, sans-serif" letter-spacing="1.5">SUNO · CLINICAL DOCUMENTATION</text>
+<text x="720" y="891" fill="#98A89A" font-size="9" font-weight="800" font-family="Manrope, Arial, sans-serif" text-anchor="middle">AI drafts. Doctors decide.</text>
+<text x="1406" y="891" fill="#98A89A" font-size="9" font-weight="800" font-family="Manrope, Arial, sans-serif" text-anchor="end">v0.1 / SYNTHETIC DEMO</text>
+</g>
+</svg>
