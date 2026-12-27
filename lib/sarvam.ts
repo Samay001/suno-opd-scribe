@@ -14,7 +14,8 @@ export async function startTranscription(file: File) {
   const links = await api('/upload-files','POST',{job_id:created.job_id,files:[name]});
   const url = links.upload_urls?.[name]?.file_url;
   if (!url) throw new Error('Sarvam did not return an upload URL.');
-  const upload = await fetch(url,{method:'PUT',headers:{'Content-Type':file.type || 'application/octet-stream',...(String(links.storage_container_type).startsWith('Azure') ? {'x-ms-blob-type':'BlockBlob'} : {})},body:file});
+  const contentType = file.type.toLowerCase().startsWith('audio/webm') ? 'audio/webm' : file.type || 'application/octet-stream';
+  const upload = await fetch(url,{method:'PUT',headers:{'Content-Type':contentType,...(String(links.storage_container_type).startsWith('Azure') ? {'x-ms-blob-type':'BlockBlob'} : {})},body:file});
   if (!upload.ok) throw new Error(`Audio upload failed (${upload.status}).`);
   await api(`/${encodeURIComponent(created.job_id)}/start`,'POST');
   return created.job_id as string;
